@@ -101,9 +101,8 @@ __Diagram:__
 ![usecase](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/33d4c938-e3a7-422e-a1b1-559216781bc6)
 
 Figure 1 Profile Management Use Case
-# Brief
 
-## Description:
+## Brief Description:
 The use case diagram (Figure 1) illustrates the essential processes for users and
 administrators to perform basic operations by logging into the system. Both users and
 administrators have the ability to exit the system. Additionally, users can initiate the

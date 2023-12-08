@@ -1,1 +1,11 @@
-[CENG 407 Work Plan](https://docs.google.com/spreadsheets/d/1NZ16rgVrJvtfhNRytyvRbv-b0XStgi2u7oaj3lVEMeY/edit#gid=0)
+# SOLAR ENERGY APPLICATION
+
+## Team Members
+
+* Erhan Özalp 201911047
+* Yunus Emre Görgü 201911202
+* Berkay Avcı
+* Yunus Emre Arslan
+
+## Advisor
+* PhD Serdar Arslan

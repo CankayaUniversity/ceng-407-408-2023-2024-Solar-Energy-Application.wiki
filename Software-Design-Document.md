@@ -1046,13 +1046,13 @@ Confirming Panel Configuration: The user confirms the panel configuration after 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/13d0ec46-e830-4950-9544-368fd2af43f6)
 
 
-_Figure 6 Project Components of Solar Application_
+_Figure 7 Project Components of Solar Application_
 
 
-## 3.1	Brief Description of Figure 6
+## 3.1	Brief Description of Figure 7
 
 
-Figure 6 shows the actions that the user and company user can perform within the solar application. The regular user can select solar panels, perform cost analysis, save their transactions and exit the application. The company user can edit the information for billing purposes and send the results back to the regular user.
+Figure 7 shows the actions that the user and company user can perform within the solar application. The regular user can select solar panels, perform cost analysis, save their transactions and exit the application. The company user can edit the information for billing purposes and send the results back to the regular user.
 
 
 
@@ -1092,7 +1092,7 @@ Emphasizing on the maintenance, cleanliness, and ideal positioning of solar pane
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/fe9fed8a-78ee-4d18-9853-b891633e6792)
 
  
-_Figure 7 Blog Page_
+_Figure 8 Blog Page_
 
 
 Users will be able to access many places on the blog page and it will be the home page.
@@ -1100,7 +1100,7 @@ Users will be able to access many places on the blog page and it will be the hom
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/c5cba98c-b295-4d28-a3bb-2c51d23529cc)
 
  
-_Figure 8 Login Page User and Company User_
+_Figure 9 Login Page User and Company User_
 
 
 Users and company pages can be logged in with different tokens.
@@ -1109,9 +1109,9 @@ Users and company pages can be logged in with different tokens.
 
 
   
-_Figure 9 Home Page and Drawing Page_
+_Figure 10 Home Page and Drawing Page_
 
-In this Figure 9, Users will be able to control all settings and view drawing performances. Only company owners will be able to see invoices. Users will be able to make drawings.
+In this Figure 10, Users will be able to control all settings and view drawing performances. Only company owners will be able to see invoices. Users will be able to make drawings.
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"

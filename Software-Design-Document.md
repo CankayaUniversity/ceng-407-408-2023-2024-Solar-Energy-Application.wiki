@@ -2,7 +2,9 @@
 ## 1.1	Purpose
 
  The primary objective of the "Solar Energy Application" project is to introduce a comprehensive software solution tailored specifically for solar panel sellers. Recognizing the challenges and complexities that solar panel sellers face, especially when dealing with diverse geographic locations and varying sunlight intensities, this application seeks to simplify and optimize their sales processes. By harnessing the power of Artificial Intelligence (AI), the application aims to accurately calculate the degree of sunlight exposure specific to any chosen location worldwide.
-By integrating advanced functionalities, the Solar Energy Application facilitates an immersive experience for its users. Sellers can seamlessly input a customer's address into the system, which then interacts synergistically with Google Maps. As a result, users can visualize the selected address through detailed satellite imagery, offering a tangible perspective of the location's solar potential.
+By integrating advanced functionalities, the Solar Energy Application facilitates an immersive experience for its users. Sellers can seamlessly input a customer's address into the system, which then interacts synergistically with Google Maps.
+
+As a result, users can visualize the selected address through detailed satellite imagery, offering a tangible perspective of the location's solar potential.
 Furthermore, one of the standout features of this application is its simulation capability. Instead of traditional on-site evaluations that are often resource-intensive and time-consuming, the Solar Energy Application empowers users to virtually replace and position solar panels within the simulation. This simulation-based approach not only reduces unnecessary expenses associated with physical site visits but also provides a more efficient means of decision-making. Sellers can assess the optimal positioning and efficiency of solar panels without the need for extensive fieldwork or human-intensive calculations.
 In essence, the Solar Energy Application transcends geographical boundaries, enabling solar panel sellers, initially from Turkey and eventually from around the globe, to harness the benefits of AI-driven insights and simulations. Through this innovative platform, sellers can make informed decisions, optimize sales strategies, and provide value-added services to their customers, ushering in a new era of efficiency and effectiveness in the solar energy industry.
 
@@ -897,3 +899,216 @@ At the conclusion of each sprint, an additional buffer of 4 working days has bee
 Following the successful completion of all sprints, a dedicated 30-day period is earmarked for comprehensive usability testing. This phase aims to ensure that the application operates efficiently, meeting user expectations and performance benchmarks.
 debt. When all sprints are completed, next 10 days will be spent for usability tests.
 
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/e82477df-a747-4162-879c-61e7915a1789)
+_Figure 3 Gantt Chart of Work Plan_
+
+
+### 2.1.1	Class Diagram
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/4194a587-7ad8-42c7-b59b-25ea31dde721)
+
+_Figure 4 Class Diagram of Solar Energy Application project_
+
+
+_Figure 4_ shows the class diagram for the Solar Energy Application, illustrating the system architecture and data relationships. The User class represents individuals using the application, holding personal details and a reference to a Company, signifying a user's affiliation. The Company class encapsulates attributes of a business entity, including a linked Address. The Address class is detailed to include comprehensive location information, connected to a Country, which provides additional geographic context. Customer is a subclass of User, tailored for clients engaging with solar projects. Key project details are captured within the Project class, linked to Customer and Address, and include consumption data, which is further detailed in the ConsumptionProfile. This profile is crucial for tailoring the application's energy solutions to individual usage patterns. The class diagram forms the backbone of the application, facilitating an organized approach to handling user data, business details, and project-specific information.
+
+ 
+
+## 2.2	Architecture Design of Simulation
+
+
+### 2.2.1 Energy Efficiency Analysis
+
+Summary: This system provides users with an energy efficiency analysis. Users can gather information on energy efficiency, learn about solar panel positioning strategies, and simulate energy production under various weather conditions.
+
+Actors: User, System
+
+Precondition: The user must initiate the application.
+
+Basic Sequence:
+
+The user opens the application to initiate the energy efficiency analysis.
+
+The user reviews available energy efficiency strategies.
+
+The user simulates different solar panel positioning options.
+
+The system simulates energy production under different weather conditions.
+
+The user can review the outcomes related to energy production.
+
+Exception: Database connection might fail.
+
+Post Conditions: None
+
+Priority: Medium
+
+
+### 2.2.2 Reporting and Analysis
+
+Summary: Users can report and visualize energy efficiency analysis results, create visual graphs, and share the analysis findings.
+
+Actor: User
+
+Precondition: The user must have completed the energy efficiency analysis.
+
+Basic Sequence:
+
+The user uses reporting options to visualize analysis results.
+
+The user visualizes energy efficiency data with graphs.
+
+The user can save analysis results in formats like PDF.
+
+The user can share analysis findings through built-in sharing options.
+
+Exception: None
+
+Post Conditions: None
+
+Priority: High
+
+
+### 2.2.3 User Profile Management
+
+Summary: Users can update their profile information, save energy efficiency analyses, and access past analyses.
+
+Actor: User
+
+Precondition: The user must log into the application.
+
+Basic Sequence:
+
+The user utilizes profile management options to update profile details.
+
+The user views past energy efficiency analyses.
+
+The user can access historical data to review and compare previous analyses.
+
+Exception: Database connection might fail.
+
+Post Conditions: User profile updates and analyses are stored and updated in the database.
+
+Priority: Medium
+
+ 
+### 2.3	Activity Diagram
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/a617ae45-6f71-462d-8691-65d77b1b4f2b)
+
+ 
+_Figure 5 Activity Diagram of Scenario Solar_
+
+
+_Figure 5_
+User Login: The user starts the process by logging into the application.
+
+Location Selection: The user selects a location for solar panel installation.
+
+Sunlight Analysis: The system analyzes sunlight exposure data of the selected location.
+
+Panel Configuration: The user chooses from different solar panel configuration options.
+
+Simulation: The system performs the installation simulation with the selected configuration.
+
+Display of Results: Simulation results are displayed to the user.
+
+Report Save/Print: User saves or prints the simulation report.
+
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/711b2fdd-8106-4770-8d19-7fed31c051b1)
+
+ 
+_Figure 6 Activity Diagram of Scenario Solar_
+
+
+
+Access Panel Configuration: The user accesses the panel configuration module.
+
+Input Dimensions of the Property: The user enters information regarding the dimensions of the property.
+
+Selecting Panel Type: The user makes a choice among different solar panel types.
+
+Adjusting Panel Angle and Orientation: The user determines the angle of the panel and which direction it faces.
+
+Calculation of Expected Efficiency: The system calculates the expected efficiency based on the information and selections entered by the user.
+
+Presentation of Cost Estimate: The system provides a cost estimate based on the configuration selection.
+
+Confirming Panel Configuration: The user confirms the panel configuration after reviewing all the details. 
+
+# 3.	USE CASE REALIZATIONS
+
+
+**Solar Application Project**
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/13d0ec46-e830-4950-9544-368fd2af43f6)
+
+
+_Figure 6 Project Components of Solar Application_
+
+
+## 3.1	Brief Description of Figure 6
+
+
+Figure 6 shows the actions that the user and company user can perform within the solar application. The regular user can select solar panels, perform cost analysis, save their transactions and exit the application. The company user can edit the information for billing purposes and send the results back to the regular user.
+
+
+
+### 3.1.1	GUI Design
+
+
+Viewing Products: The user can view a list of available solar panel products. This function allows them to obtain information about different models, features and specifications.
+
+Solar Panel Selection: Users can compare between different options to choose the solar panel that best suits their needs. This selection refers to a customized process that can be made based on energy needs, budget and space availability.
+
+Cost Analysis: The user can analyze the cost and return of the selected solar panel(s). This function provides a detailed look at how the investment will perform over the long term.
+
+Saving: The user can save their current selections and configurations so they can continue where they left off later.
+
+Logout: The user can log out when he completes the process or wants to leave the application for later use.
+
+Edit: Company user can edit solar panel details and billing. This may include functions such as updating product information or configuring billing settings.
+
+
+### 3.1.2	Environment Design
+
+
+Environment Design focuses on curating interactive spaces tailored for solar panel exploration and analysis. The application primarily offers two distinct environments: Product Viewing and Cost Analysis environments. The Product Viewing environment showcases an array of solar panel models, allowing users to evaluate aesthetics and design. In contrast, the Cost Analysis environment facilitates comprehensive comparisons based on efficiency, pricing, and other vital parameters. Both environments incorporate dynamic lighting and environmental conditions to simulate real-world scenarios, enhancing user engagement and decision-making.
+
+
+
+
+# 4.	ENVIRONMENT
+## 4.1	Modelling Environment
+
+In this solar application project, virtual environments are crafted using advanced 3D modeling techniques. Real-world solar panels, inverters, and associated equipment are meticulously designed using specialized software tools and seamlessly integrated into this virtual setting.
+For residential setups, users can simulate solar panels placed on their rooftops and experiment with various parameters such as panel positioning, angles, and other critical factors. This allows them to analyze the potential energy production based on different configurations.
+For commercial installations, users can investigate how to optimize energy production for structures like office buildings or shopping malls. Within this framework, they have the flexibility to choose from a range of panel options, types of inverters, and energy storage solutions.
+Furthermore, by simulating the efficiency of solar panels under different weather conditions, users can observe how panel efficiency varies. Such analyses provide insights into the optimal positioning and maintenance of solar panels to maximize their performance over time.
+Emphasizing on the maintenance, cleanliness, and ideal positioning of solar panels, users can explore strategies to enhance the long-term efficacy and efficiency of these systems.
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/fe9fed8a-78ee-4d18-9853-b891633e6792)
+
+ 
+_Figure 7 Blog Page_
+
+
+Users will be able to access many places on the blog page and it will be the home page.
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/c5cba98c-b295-4d28-a3bb-2c51d23529cc)
+
+ 
+_Figure 8 Login Page User and Company User_
+
+
+Users and company pages can be logged in with different tokens.
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/assets/80114964/61627fa8-a30f-44a5-a2ec-206126a1358d)
+
+
+  
+Figure 9 Home Page and Drawing Page
+
+	In this Figure 9, Users will be able to control all settings and view drawing performances. Only company owners will be able to see invoices. Users will be able to make drawings.

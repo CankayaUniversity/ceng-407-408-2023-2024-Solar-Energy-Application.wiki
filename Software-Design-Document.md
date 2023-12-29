@@ -2020,7 +2020,7 @@ ul
  lang=EN-US style='font-family:"Cambria",serif;mso-fareast-font-family:Cambria;
  mso-bidi-font-family:Cambria;letter-spacing:-.05pt'><span style='mso-list:
  Ignore'>5.<span style='font:7.0pt "Times New Roman"'><![endif]></a><span
- style='mso-bookmark:_Toc154784244'><span style='mso-ansi-language:TR'>REFERENCES</span></span><span
+ style='mso-bookmark:_Toc154784244'><span style='mso-ansi-language:TR'></span>REFERENCES</span></span><span
  lang=EN-US><o:p></o:p></span><span style='font-size:11.0pt;mso-ansi-language:
  TR;font-weight:normal'><w:sdtPr></w:sdtPr></span></h1>
  <w:Sdt Bibliography="t" ID="111145805">

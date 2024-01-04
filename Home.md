@@ -1,4 +1,16 @@
 # SOLAR ENERGY APPLICATION
+## Content
+* [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/wiki/Project-Work-Plan)
+
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/wiki/Literature-Review)
+
+* [SRS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/wiki/Software-Requirements-Specification)
+
+* [SDD](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/wiki/Software-Design-Document)
+
+* [Website](https://407-webpage.vercel.app/)
+
+* [Project Report 407](https://github.com/CankayaUniversity/ceng-407-408-2023-2024)
 
 ## Team Members
 

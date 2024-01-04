@@ -10,7 +10,8 @@
 
 * [Website](https://407-webpage.vercel.app/)
 
-* [Project Report 407](https://github.com/CankayaUniversity/ceng-407-408-2023-2024)
+* [Project Report 407](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/files/13836194/SolarApp_Project_Report.pdf)
+
 
 ## Team Members
 

@@ -171,8 +171,7 @@ ___For Company User:___
 
 ## 3.4 Software System attributes
 ### 3.4.1. Portability
-The software must be able to run smoothly on Windows, macOS and Linux operating
-systems.
+The software must be able to run smoothly on Google Chrome, Mozilla Firefox and Opera GX browsers. 
 ### 3.4.2. Usability
 The interface should be intuitive and easily accessible for users.
 

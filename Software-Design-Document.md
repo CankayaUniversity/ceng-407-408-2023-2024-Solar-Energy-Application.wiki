@@ -1,12 +1,15 @@
 # 1.	INTRODUCTION
 ## 1.1	Purpose
 
- The primary objective of the "Solar Energy Application" project is to introduce a comprehensive software solution tailored specifically for solar panel sellers. Recognizing the challenges and complexities that solar panel sellers face, especially when dealing with diverse geographic locations and varying sunlight intensities, this application seeks to simplify and optimize their sales processes. By harnessing the power of Artificial Intelligence (AI), the application aims to accurately calculate the degree of sunlight exposure specific to any chosen location worldwide.
-By integrating advanced functionalities, the Solar Energy Application facilitates an immersive experience for its users. Sellers can seamlessly input a customer's address into the system, which then interacts synergistically with Google Maps.
+ The primary objective of the "Solar Energy Application" project is to introduce a comprehensive software solution tailored specifically for solar panel sellers. Recognizing the challenges and complexities that solar panel sellers face, especially when dealing with diverse geographic locations and varying sunlight intensities, this application seeks to simplify and optimize their sales processes. By harnessing the power of Artificial Intelligence (AI), the application aims to accurately calculate the degree of sunlight exposure specific to any chosen location worldwide. By integrating advanced functionalities, the Solar Energy Application facilitates an immersive experience for its users.
 
-As a result, users can visualize the selected address through detailed satellite imagery, offering a tangible perspective of the location's solar potential.
-Furthermore, one of the standout features of this application is its simulation capability. Instead of traditional on-site evaluations that are often resource-intensive and time-consuming, the Solar Energy Application empowers users to virtually replace and position solar panels within the simulation. This simulation-based approach not only reduces unnecessary expenses associated with physical site visits but also provides a more efficient means of decision-making. Sellers can assess the optimal positioning and efficiency of solar panels without the need for extensive fieldwork or human-intensive calculations.
-In essence, the Solar Energy Application transcends geographical boundaries, enabling solar panel sellers, initially from Turkey and eventually from around the globe, to harness the benefits of AI-driven insights and simulations. Through this innovative platform, sellers can make informed decisions, optimize sales strategies, and provide value-added services to their customers, ushering in a new era of efficiency and effectiveness in the solar energy industry.
+ Sellers can seamlessly input a customer's address into the system, which then interacts synergistically with Google Maps.
+
+ As a result, users can visualize the selected address through detailed satellite imagery, offering a tangible perspective of the location's solar potential. Furthermore, one of the standout features of this application is its simulation capability. Instead of traditional on-site evaluations that are often resource- intensive and time-consuming, the Solar Energy Application empowers users to virtually replace and position solar panels within the simulation.
+
+ This simulation-based approach not only reduces unnecessary expenses associated with physical site visits but also provides a more efficient means of decision-making. Sellers can assess the optimal positioning and efficiency of solar panels without the need for extensive fieldwork or human-intensive calculations. In essence, the Solar Energy Application transcends geographical boundaries, enabling solar panel sellers, initially from Turkey and eventually from around the globe, to harness the benefits of AI-driven insights and simulations.
+
+ Through this innovative platform, sellers can make informed decisions, optimize sales strategies, and provide value-added services to their customers, ushering in a new era of efficiency and effectiveness in the solar energy industry.
 
 ## 1.2 Scope
 This document provides an exhaustive delineation of the scope for the "Solar Energy Application," a state-of-the-art software solution tailored for the optimization and efficient deployment of solar energy systems.
@@ -17,11 +20,11 @@ This document provides an exhaustive delineation of the scope for the "Solar Ene
 
 •	**Frontend Interface**: The user-centric frontend is meticulously crafted using React.js. Recognized for its component-based architecture and dynamic UI capabilities, React.js facilitates an immersive and responsive user experience.
 
-•	**Artificial Intelligence & Machine Learning Integration**: The application harnesses the prowess of machine learning and artificial intelligence algorithms for advanced image processing. These algorithms proficiently analyze intricate variables such as shadow positioning, atmospheric conditions, and topographical nuances to deliver optimal solar panel placement recommendations.
+•	**Artificial Intelligence & Machine Learning Integration**: The application utilizes the power of advanced image processing through machine learning and artificial intelligence algorithms to detect obstacles on rooftops and issue alerts when panel placement is desired.
 
 #### Functional Features:
 
-•	**Real-Time Image Processing**: Leveraging cutting-edge image processing technologies, the application assesses real-time environmental factors, including shadow dynamics and weather patterns, to generate precise solar system deployment suggestions.
+•	**Real-Time Image Processing**: Leveraging state-of-the-art image processing technologies, the application provides precise recommendations for solar energy system deployment by detecting obstacles.
 
 •	**Optimization Mechanisms**: Continuous refinement and training of the embedded AI and machine learning algorithms ensure that the system recommendations remain at the forefront of efficiency and effectiveness.
 
@@ -739,8 +742,6 @@ Machine Learning (ML) | The ability of computer systems to   learn from data and
 SDD | Software Design   Document.
 UML DIAGRAM | It is a modelling language which is used in Software Engineering.
 Image Processing | The process of analyzing and   manipulating images using algorithms and techniques.
-Shadow Positioning | Analysis of shading factors in the   placement of solar panels.
-Atmospheric Conditions | Analysis and impact of atmospheric   conditions (e.g., cloud cover, rain, wind, etc.).
 Optimization | The process of improving a system   or process to achieve the best possible outcome.
 User-Centric Experience | An approach focused on designing   and developing based on user needs and experience.
 Data Integration | The merging and utilization of   data from various sources into a unified format.
@@ -771,7 +772,7 @@ In fields like software development, engineering, or other technical domains, se
 
 ## 1.5	Motivation
 
-In today's world, the sustainability of energy resources and their environmental impacts are becoming increasingly crucial. Solar energy stands out as one of the most promising renewable energy sources that can address these challenges. However, the efficient installation and operation of solar energy systems are contingent upon numerous variables, including geography, weather conditions, and shading factors. This is where our "Solar Application" project comes into play.
+In today's world, the sustainability of energy resources and their environmental impacts are becoming increasingly crucial. Solar energy stands out as one of the most promising renewable energy sources that can address these challenges. However, the efficient installation and operation of solar energy systems rely significantly on detecting obstacles during panel placement. This is where our "Solar Application" project comes into play.
 
 
 The primary motivation behind this project is to streamline the installation and management of solar energy systems, reduce costs, and enhance efficiency. Through our application, users will be able to simulate the optimal placement of solar panels in real-time for a given location. This will not only boost potential energy yields but also prevent unnecessary expenses and minimize environmental impacts.
@@ -791,7 +792,7 @@ For the development of our "Solar Application," we have opted for the Scrum meth
 The development team convenes daily for a concise meeting, capped at 15 minutes, to discuss progress and potential hurdles. Within the Scrum framework, there are three pivotal roles: the Product Owner, the Scrum Master, and the Development Team. The Product Owner delineates the project requirements, while the Scrum Master ensures smooth team operations. The Development Team diligently works in alignment with the set milestones and objectives.
 
 
-One of the prime advantages of adopting Scrum is its flexibility, continuous feedback mechanism, and rapid problem-solving capabilities . At the culmination of each sprint, a segment of the project is finalized and presented to advisor for validation. Given these considerations, the Scrum methodology emerges as the most fitting and effective approach for our "Solar Application" project.
+One of the prime advantages of adopting Scrum is its flexibility, continuous feedback mechanism, and rapid problem-solving capabilities. At the culmination of each sprint, a segment of the project is finalized and presented to advisor for validation. Given these considerations, the Scrum methodology emerges as the most fitting and effective approach for our "Solar Application" project.
 
 
 In our Solar Application project, we utilized a Scrum Board to iteratively complete tasks within the current sprint. Each task is documented on story cards, which also detail their respective risk points. The Scrum board is structured into six distinct phases. The "Project Backlog" phase encompasses all processes within the sprint. The "To Do" phase outlines tasks that need immediate attention. The "In Progress" phase captures tasks currently under construction. The "In Review" phase signifies processes undergoing evaluation. The "To Deploy" phase houses modules ready for integration into the main system. Lastly, the "Done" phase highlights processes successfully integrated within the system.
@@ -833,7 +834,9 @@ _Figure 3 Gantt Chart of Work Plan_
 _Figure 4 Class Diagram of Solar Energy Application project_
 
 
-_Figure 4_ shows the class diagram for the Solar Energy Application, illustrating the system architecture and data relationships. The User class represents individuals using the application, holding personal details and a reference to a Company, signifying a user's affiliation. The Company class encapsulates attributes of a business entity, including a linked Address. The Address class is detailed to include comprehensive location information, connected to a Country, which provides additional geographic context. Customer is a subclass of User, tailored for clients engaging with solar projects. Key project details are captured within the Project class, linked to Customer and Address, and include consumption data, which is further detailed in the ConsumptionProfile. This profile is crucial for tailoring the application's energy solutions to individual usage patterns. The class diagram forms the backbone of the application, facilitating an organized approach to handling user data, business details, and project-specific information.
+_Figure 4_ shows the class diagram for the Solar Energy Application, illustrating the system architecture and data relationships. The User class represents individuals using the application, holding personal details and a reference to a Company, signifying a user's affiliation. The Company class encapsulates attributes of a business entity, including a linked Address. The Address class is detailed to include comprehensive location information, connected to a Country, which provides additional geographic context. 
+
+Customer is a model specially designed for clients engaging with solar projects. Key project details are captured within the Project class, linked to Customer and Address, and include consumption data, which is further detailed in the Consumption Profile. This profile is crucial for tailoring the application's energy solutions to individual usage patterns. The class diagram forms the backbone of the application, facilitating an organized approach to handling user data, business details, and project-specific information.
 
  
 
@@ -856,8 +859,6 @@ The user reviews available energy efficiency strategies.
 
 The user simulates different solar panel positioning options.
 
-The system simulates energy production under different weather conditions.
-
 The user can review the outcomes related to energy production.
 
 Exception: Database connection might fail.
@@ -869,21 +870,15 @@ Priority: Medium
 
 ### 2.2.2 Reporting and Analysis
 
-Summary: Users can report and visualize energy efficiency analysis results, create visual graphs, and share the analysis findings.
+Summary: The user views the results from the installed panels and then conducts the analysis.
 
 Actor: User
 
-Precondition: The user must have completed the energy efficiency analysis.
+Precondition: The user must have received the results from the installed 
 
 Basic Sequence:
 
-The user uses reporting options to visualize analysis results.
-
-The user visualizes energy efficiency data with graphs.
-
-The user can save analysis results in formats like PDF.
-
-The user can share analysis findings through built-in sharing options.
+The user views the results from the installed panels. The user conducts the analysis.
 
 Exception: None
 

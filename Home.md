@@ -14,7 +14,7 @@
 
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Solar-Energy-Application/files/14813339/Solar_Application_Test_Plan.pdf)
 
-* [SOLAR ENERGY APPLICATION_son.pdf](https://github.com/user-attachments/files/15531337/SOLAR.ENERGY.APPLICATION_son.pdf)
+* [Poster](https://github.com/user-attachments/files/15531337/SOLAR.ENERGY.APPLICATION_son.pdf)
 
 
 

@@ -18,6 +18,8 @@
 
 * [Poster](https://github.com/user-attachments/files/15531337/SOLAR.ENERGY.APPLICATION_son.pdf)
 
+* [Video Link](https://www.youtube.com/watch?v=wS-qmL5nDZo)
+
 
 
 ## Team Members
